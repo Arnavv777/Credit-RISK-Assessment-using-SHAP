@@ -5,5 +5,6 @@ pandas==2.2.3
 numpy==1.26.4
 scikit-learn==1.5.2
 joblib==1.4.2
+xgboost==3.4.1
 # Match scikit-learn/numpy to the versions you trained with.
 # If your pipeline uses xgboost / lightgbm / catboost, add it here too.
